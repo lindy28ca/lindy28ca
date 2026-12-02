@@ -4,7 +4,7 @@
 
 Diseño personajes, escenarios e interfaces y creo animaciones 2D. Estudio Diseño y Desarrollo de Simuladores y Videojuegos en TECSUP y trabajo con Photoshop y Unity en proyectos de equipo.
 
-[Portafolio de arte 2D](https://lindy28ca.github.io/) · [Mis juegos en itch.io](https://lindy28ca.itch.io/) · [Galería de DeviantArt](https://www.deviantart.com/greis28)
+[Portafolio de arte 2D](https://lindy28ca.github.io/) · [Mis juegos en itch.io](https://lindy28ca.itch.io/) · [Galería de DeviantArt](https://www.deviantart.com/lindy28)
 
 ## Proyectos destacados
 
